@@ -1,5 +1,7 @@
 In the past I developed Fifteen Puzzle Game in three languages.
 
+If you have any suggestions please contact : calmosoft@gmail.com
+
 See the next videos:
 
 [CalmoSoft Fifteen Puzzle Game in OpenCroquet](https://www.dropbox.com/s/tlehrm80vjg5k25/CalmoSoft_Puzzle_OpenCroquet.avi?dl=0)
