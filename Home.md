@@ -6,6 +6,8 @@ In the past I developed Fifteen Puzzle Game in three languages.
 
 See the next videos:
 
+[CalmoSoft Fifteen Puzzle Game in OpenCroquet](https://www.dropbox.com/s/req61d0knrbwwdz/CalmoSoft_Puzzle_MySmalltalk.avi?dl=0)
+
 [CalmoSoft Fifteen Puzzle Game in OpenCroquet](https://www.dropbox.com/s/tlehrm80vjg5k25/CalmoSoft_Puzzle_OpenCroquet.avi?dl=0)
 
 [CalmoSoft Fifteen Puzzle Game in Vista Smalltalk](https://www.dropbox.com/s/sz7v5twi71x73m3/CalmoSoft_Puzzle_VistaSmalltalk.avi?dl=0)
