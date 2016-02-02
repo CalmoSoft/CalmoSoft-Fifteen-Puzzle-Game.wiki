@@ -2,7 +2,7 @@ CalmoSoft Fifteen Puzzle Game written in the [Ring Programming Language](http://
 
 If you have any suggestions please contact : calmosoft@gmail.com
 
-In the past I developed Fifteen Puzzle Game in three languages.
+I developed Fifteen Puzzle Game in five languages.
 
 See the next videos:
 
