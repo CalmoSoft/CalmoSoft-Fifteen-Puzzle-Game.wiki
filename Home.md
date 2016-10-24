@@ -11,7 +11,7 @@ See the next videos:
 
 [CalmoSoft Fifteen Puzzle Game in OpenCroquet](https://www.dropbox.com/s/tlehrm80vjg5k25/CalmoSoft_Puzzle_OpenCroquet.avi?dl=0)
 
-[CalmoSoft Fifteen Puzzle Game in Ring](https://https://www.dropbox.com/s/bcjyi8fffq49610/CalmoSoftPuzzleGame.mp4?dl=0
+[CalmoSoft Fifteen Puzzle Game in Ring](https://www.dropbox.com/s/bcjyi8fffq49610/CalmoSoftPuzzleGame.mp4?dl=0
 )
 
 [CalmoSoft Fifteen Puzzle Game in Vista Smalltalk](https://www.dropbox.com/s/sz7v5twi71x73m3/CalmoSoft_Puzzle_VistaSmalltalk.avi?dl=0)
